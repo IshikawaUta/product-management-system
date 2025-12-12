@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  product-management-system:
+    container_name: pms_app_caddy
+    build:
+      context: .
+    
+    env_file:
+      - ./.env
+
+    ports:
+      - "8088:80"
+      - "8448:443"
+
+    restart: unless-stopped

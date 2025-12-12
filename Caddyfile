@@ -1,0 +1,17 @@
+:80 {
+    root * /web/static
+    
+    handle /api/* {
+        reverse_proxy 0.0.0.0:7070 
+    }
+    
+    handle {
+        try_files {path} {path}/ index.html
+        file_server
+    }
+    
+    log {
+        output stdout
+        format json
+    }
+}

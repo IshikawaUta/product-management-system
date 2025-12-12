@@ -1,0 +1,193 @@
+/* web/static/css/style.css - Cyberpunk Theme */
+@import url('https://fonts.googleapis.com/css2?family=Major+Mono+Display&family=Share+Tech+Mono&display=swap');
+
+:root {
+    /* Skema Warna Neon */
+    --neon-blue: #00FFFF;
+    --neon-pink: #FF00FF;
+    --neon-green: #00FF7F;
+    --dark-bg: #0A0A0A;
+    --darker-bg: #000000;
+}
+
+body {
+    background-color: var(--darker-bg); /* Latar belakang hitam pekat */
+    color: var(--neon-blue); /* Teks dasar neon biru */
+    font-family: 'Share Tech Mono', monospace; /* Font Monospace/Futuristik */
+}
+
+/* Container dan Area Login */
+.container {
+    background-color: var(--dark-bg);
+    border: 1px solid var(--neon-pink); /* Border neon pink */
+    box-shadow: 0 0 15px var(--neon-pink), 0 0 5px var(--neon-pink) inset;
+    padding: 30px;
+    border-radius: 5px;
+    /* Efek sedikit Glitch */
+    transform: skew(-0.5deg);
+}
+
+#login-area h2 {
+    color: var(--neon-green);
+    text-shadow: 0 0 10px var(--neon-green);
+    font-family: 'Major Mono Display', monospace;
+    letter-spacing: 2px;
+}
+
+/* Navbar */
+#dashboard-area .navbar {
+    margin-bottom: 20px;
+    background-color: var(--darker-bg) !important;
+    border-bottom: 2px solid var(--neon-blue);
+    box-shadow: 0 5px 10px rgba(0, 255, 255, 0.3);
+}
+
+.navbar-brand {
+    color: var(--neon-pink) !important;
+    text-shadow: 0 0 5px var(--neon-pink);
+    font-family: 'Major Mono Display', monospace;
+    letter-spacing: 3px;
+}
+
+/* Judul Dashboard */
+#dashboard-area h3 {
+    color: var(--neon-green);
+    text-shadow: 0 0 8px var(--neon-green);
+}
+
+/* Tombol */
+.btn-primary {
+    background-color: var(--neon-pink);
+    border-color: var(--neon-pink);
+    color: var(--darker-bg);
+    font-weight: bold;
+    transition: all 0.3s ease;
+    font-family: 'Major Mono Display', monospace;
+}
+
+.btn-primary:hover {
+    background-color: var(--neon-pink);
+    border-color: var(--neon-pink);
+    box-shadow: 0 0 10px var(--neon-pink);
+    opacity: 0.9;
+}
+
+.btn-success {
+    background-color: var(--neon-green);
+    border-color: var(--neon-green);
+    color: var(--darker-bg);
+    font-weight: bold;
+    font-family: 'Share Tech Mono', monospace;
+}
+
+.btn-success:hover {
+    background-color: var(--neon-green);
+    border-color: var(--neon-green);
+    box-shadow: 0 0 8px var(--neon-green);
+}
+
+.btn-info {
+    background-color: var(--neon-blue);
+    border-color: var(--neon-blue);
+    color: var(--darker-bg);
+}
+.btn-info:hover {
+    box-shadow: 0 0 8px var(--neon-blue);
+}
+
+.btn-danger {
+    background-color: #FF4500; /* Orange-Red Neon */
+    border-color: #FF4500;
+}
+.btn-danger:hover {
+    box-shadow: 0 0 8px #FF4500;
+}
+
+.btn-outline-light {
+    color: var(--neon-blue) !important;
+    border-color: var(--neon-blue) !important;
+    font-family: 'Share Tech Mono', monospace;
+}
+.btn-outline-light:hover {
+    background-color: var(--neon-blue) !important;
+    color: var(--darker-bg) !important;
+}
+
+/* Input Form */
+.form-control {
+    background-color: var(--darker-bg);
+    color: var(--neon-green);
+    border: 1px solid var(--neon-blue);
+    box-shadow: 0 0 5px rgba(0, 255, 255, 0.5);
+    transition: all 0.2s ease;
+}
+
+.form-control:focus {
+    background-color: var(--darker-bg);
+    color: var(--neon-green);
+    border-color: var(--neon-pink);
+    box-shadow: 0 0 8px var(--neon-pink);
+}
+
+.form-label {
+    color: var(--neon-blue);
+}
+
+/* Tabel */
+.table {
+    --bs-table-bg: var(--dark-bg);
+    --bs-table-striped-bg: #1A1A1A;
+    --bs-table-hover-bg: #2A2A2A;
+    color: var(--neon-blue);
+    border: 1px solid var(--neon-pink);
+}
+
+.table thead th {
+    color: var(--neon-green);
+    border-bottom: 2px solid var(--neon-green);
+    font-family: 'Major Mono Display', monospace;
+}
+
+/* Modal */
+.modal-content {
+    background-color: var(--dark-bg);
+    border: 2px solid var(--neon-pink);
+    box-shadow: 0 0 20px var(--neon-pink);
+}
+
+.modal-header {
+    border-bottom: 1px solid var(--neon-blue);
+}
+
+.modal-title {
+    color: var(--neon-pink);
+    text-shadow: 0 0 5px var(--neon-pink);
+    font-family: 'Major Mono Display', monospace;
+}
+
+.modal-footer {
+    border-top: 1px solid var(--neon-blue);
+}
+
+/* Alerts */
+.alert-danger {
+    color: var(--darker-bg);
+    background-color: var(--neon-pink);
+    border-color: var(--neon-pink);
+    font-weight: bold;
+    text-shadow: none;
+}
+.alert-success {
+    color: var(--darker-bg);
+    background-color: var(--neon-green);
+    border-color: var(--neon-green);
+    font-weight: bold;
+    text-shadow: none;
+}
+.alert-warning {
+    color: var(--darker-bg);
+    background-color: var(--neon-blue);
+    border-color: var(--neon-blue);
+    font-weight: bold;
+    text-shadow: none;
+}
